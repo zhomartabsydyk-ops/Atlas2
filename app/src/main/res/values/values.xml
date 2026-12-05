@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Атлас</string>
+    <string name="accessibility_description">Позволяет голосовому ассистенту Атлас нажимать и листать в приложениях по твоей команде</string>
+
+    <color name="atlas_bg">#05010F</color>
+    <color name="ic_launcher_background">#07021A</color>
+
+    <style name="Theme.Atlas.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/atlas_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Atlas</item>
+    </style>
+
+    <style name="Theme.Atlas" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/atlas_bg</item>
+    </style>
+</resources>

@@ -114,6 +114,9 @@ fun AtlasApp(refresh: Int) {
 
 @Composable
 fun HomeScreen() {
+        add(Step("Ассистент по умолчанию", "Запуск Атласа как Bixby",
+        isDone = ::isDefaultAssistant,
+        intent = ::assistantIntent))
     var listening by remember { mutableStateOf(false) }
 
     val transition = rememberInfiniteTransition(label = "orb")
